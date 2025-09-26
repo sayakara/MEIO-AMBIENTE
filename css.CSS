@@ -1,0 +1,70 @@
+/*
+               ********************
+          *****limpar formatações*******
+               ********************
+*/
+*{
+    margin: 0;
+    padding: 0;
+}
+/*
+           ********************
+      *****formatçoes genericas*******
+           ********************
+*/
+body{
+font-size: 16px;
+font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif ;
+background: #c4c4c4;
+}
+h1,h2{
+    color: #252525;
+    font-size: 40px;
+}
+h3{
+    color: #565656;
+    background: #CCCCCC;
+    padding: 5px;
+}
+/*
+         ********************
+    *****       HEAD      *******
+         ********************
+*/
+#titulo{
+background-color:chartreuse;
+padding: 40px;
+text-align: center;
+font-size: 18px;
+
+}
+/*
+         ********************
+    *****       BODY      *******
+         ********************
+*/
+#corp{
+text-align: center;
+padding: 100px;
+}
+#co{
+border: 1px solid;
+border-color: black;
+padding: 10px;
+font-size: 40px ;
+margin: 1px;
+}
+.white{
+     color: rgb(193, 241, 199);
+}
+
+
+
+
+
+
+
+
+
+
+
